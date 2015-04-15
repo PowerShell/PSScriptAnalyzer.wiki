@@ -26,3 +26,5 @@ PSScriptAnalyzer is an evolving product and we hope that this tool will help Pow
 ### Changes to the Engine 
 
 * Engine will continue to run rules against scripts/modules and report any rule exceptions as as non-terminating errors (such as parser errors)
+
+* If -Recurse is supplied, PSScriptAnalyzer will do a recursive checking on files within any sub-folder of the specified directory.
