@@ -3,7 +3,7 @@ We have made numerous additions and updates since releasing PowerShell ScriptAna
 ## Features:
 * "Recursive" switch to analyze a folderpath in Invoke-ScriptAnalyzer
 * Three levels of Severity - Error/Warning/Informational
-* Robust Engine that does emits non-terminating errors (Ex: parse fail) and continues rule application when running on multiple scripts
+* Robust Engine that does emits non-terminating errors (Ex: for failed ast parse) and continues rule application when running on multiple scripts
 
 
 ## Rules:
