@@ -1,6 +1,8 @@
 # PSScriptAnalyzer
 
-We have made a lot of changes since our first release of the tool in WMF5. Below you will find a list of changes that we've already made into our engine. You can also find a list of items that are in our current development plan. We welcome contributions on more community rules and engine functionalities.
+We have made a lot of changes since our first release of the tool in WMF5. In the next page "Fixes, Features and New Rules since Feb WMF 5.0", you can see a list of changes that we've already made into our engine. 
+
+On this page you will find a list of items that are in our current development plan. We welcome contributions on engine improvements and additional community rules.
 
 PSScriptAnalyzer is an evolving product and we hope that this tool will help PowerShell script developers to build better scripts.
 
