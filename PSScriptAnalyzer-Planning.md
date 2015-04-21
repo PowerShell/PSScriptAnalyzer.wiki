@@ -22,9 +22,25 @@ PSScriptAnalyzer is an evolving product and we hope that this tool will help Pow
 
 * Add rule severity in each rule
 
-##New Features:
+### Suppression ###
+* Allow user to suppress rule(s) on specified parts of the script (eg. Functions, classes or the entire script)
+
+* Output suppressed warnings
+
+### Retrieve Customized Rules Recursively
+
+* Retrieve customized rules recursively under given directory when -Recurse is used.
+
+### Get-ScriptAnalyzerRule changes
+
+* Add rule wildcard support
+* Add filter to get rules by severity
+
+##New Features Added to PSScriptAnalyzer
 ### Changes to the Engine 
 
 * Engine will continue to run rules against scripts/modules and report any rule exceptions as as non-terminating errors (such as parser errors)
 
 * If -Recurse is supplied, PSScriptAnalyzer will do a recursive checking on files within any sub-folder of the specified directory.
+
+###For more feature requests and bug reports, please go to Issues.
