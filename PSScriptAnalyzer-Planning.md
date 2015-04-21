@@ -43,4 +43,4 @@ PSScriptAnalyzer is an evolving product and we hope that this tool will help Pow
 
 * If -Recurse is supplied, PSScriptAnalyzer will do a recursive checking on files within any sub-folder of the specified directory.
 
-###For more feature requests and bug reports, please go to Issues.
+###For more feature requests and bug reports, please go to [Issues]https://github.com/PowerShell/PSScriptAnalyzer/issues)
