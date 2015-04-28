@@ -4,7 +4,7 @@ We have made numerous additions and updates since releasing PowerShell ScriptAna
 * "Recursive" switch to analyze a folderpath in Invoke-ScriptAnalyzer
 * Three levels of Severity - Error/Warning/Informational
 * Robust Engine that does emits non-terminating errors (Ex: for failed ast parse) and continues rule application when running on multiple scripts
-* Add wild card supports for rules in Invoke-ScriptAnalyzer. Eg. Invoke-ScriptAnalyzer -IncludeRule PSAvoid* will apply all rules starting with PSAvoid* in built in rule assemblies.
+* Add wild card supports for rules in Invoke-ScriptAnalyzer and Get-ScriptAnalyzerRule. Eg. Invoke-ScriptAnalyzer -IncludeRule PSAvoid* will apply all rules starting with PSAvoid* in built in rule assemblies.
 * Add -Severity to Get-ScriptAnalyzerRules. Get-ScriptAnalyzer -Severity will filter rules based on the severity given.
 * **Suppression** functionality. Users are now able to specify suppression on certain parts of the scripts by specifying "SupressMessageAttribute". More details will come in blog posts.Also comes with this feature is the ability for users to display a list of suppressed messages.
 
