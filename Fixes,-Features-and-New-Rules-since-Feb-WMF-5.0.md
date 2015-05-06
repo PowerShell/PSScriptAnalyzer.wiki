@@ -15,7 +15,8 @@ We have made numerous additions and updates since releasing PowerShell ScriptAna
 * Detecting the usage of positional parameters as opposed to using named parameters
 * Detect DSC configuration/resource files and disable default rule checkings on DSC configuration and resource files.
 * UseShouldProcessForStateChangingFunctions - If an advanced function has Verbs like New/Start/Stop/Restart/Reset/Set- that will change system state, it should support ShouldProcess attribute.
-* AvoidUsingWMIObjectCmdlet - For PowerShell 3.0 and above, usage of WMIObject is not recommended. This rule is to detect WMIObject usage in scripts that are written for PS 3.0 and above.  
+* AvoidUsingWMICmdlet- For PowerShell 3.0 and above, usage of WMIObject is not recommended. This rule is to detect WMIObject usage in scripts that are written for PS 3.0 and above.  
+
 
 ## Fixes:
 * Better heuristics to detect usage of Username and Password instead of PSCredential type
@@ -24,6 +25,4 @@ We have made numerous additions and updates since releasing PowerShell ScriptAna
 * Identifying usage of PSBound parameters and PowerShell supplied variables such as $MyInvocation
 * Fixed terminating errors including "Illegal characters in Path"
 * Display properties in output are now consistent with the object properties so it would be easy to do property accessing
-
-
-
+* Better engine to import customized rules correctly.
