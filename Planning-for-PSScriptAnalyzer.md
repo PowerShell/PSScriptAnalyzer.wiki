@@ -8,9 +8,7 @@ PSScriptAnalyzer is an evolving product and we hope that this tool will help Pow
 
 
 ##Planned changes:
-### Add Suppress capability
 
-* Have similar functionality support as FxCop that allows the user to suppress certain rules on certain functions/modules/files within scripts.
 
 ### Add RuleSet functionality
 
@@ -18,7 +16,7 @@ PSScriptAnalyzer is an evolving product and we hope that this tool will help Pow
 
 * Group rules together to apply Invoke-ScriptAnalyzer
 
-### Change format of Get-ScriptAnalyzer
+### Change format of Get-ScriptAnalyzer (Completed)
 
 * Add rule severity in each rule
 
@@ -31,10 +29,7 @@ PSScriptAnalyzer is an evolving product and we hope that this tool will help Pow
 
 * Retrieve customized rules recursively under given directory when -Recurse is used.
 
-### Get-ScriptAnalyzerRule changes
 
-* Add rule wildcard support
-* Add filter to get rules by severity
 
 ##New Features Added to PSScriptAnalyzer
 ### Changes to the Engine 
@@ -42,5 +37,12 @@ PSScriptAnalyzer is an evolving product and we hope that this tool will help Pow
 * Engine will continue to run rules against scripts/modules and report any rule exceptions as as non-terminating errors (such as parser errors)
 
 * If -Recurse is supplied, PSScriptAnalyzer will do a recursive checking on files within any sub-folder of the specified directory.
+
+* Suppression functionality 
+    Have similar functionality support as FxCop that allows the user to suppress certain rules on certain functions/modules/files within scripts.
+
+* Wildcard support for both Inovke-ScriptAnalyzer and Get-ScriptAnalyzerRule
+    eg. Invoke-ScriptAnalyzer -IncludeRule PSAvoid*
+* Added filter to get rules by severity
 
 ###For more feature requests and bug reports, please go to [Issues]( https://github.com/PowerShell/PSScriptAnalyzer/issues)
