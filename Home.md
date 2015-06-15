@@ -1,1 +1,1 @@
-Welcome to the PSScriptAnalyzer wiki!
+#Welcome to the PSScriptAnalyzer wiki!
