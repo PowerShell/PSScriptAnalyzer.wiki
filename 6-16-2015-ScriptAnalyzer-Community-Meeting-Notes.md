@@ -1,5 +1,5 @@
 * Suppressing rule scenario requirements
- - Scott's team to finish the suppression feature -> right click and enable suppression source/file
+ - Scott's team [ScriptAnalyzer ISE Plugin] to finish the suppression feature -> right click and enable suppression source/file
 
 * Profile discussion
  - Kirk: Only need to turn some things off 
