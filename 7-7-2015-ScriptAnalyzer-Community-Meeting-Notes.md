@@ -11,4 +11,8 @@
  - Validate help comments
  - Help file should be utf-8
 
- - Have a Youtube channel
+* Have a Youtube channel
+
+
+* Recording of the Skype Meeting
+ - [https://onedrive.live.com/redir?resid=EF4B329A5EB9EA4D!123&authkey=!AGLQBSUG2g-qepw&ithint=video%2cmp4](https://onedrive.live.com/redir?resid=EF4B329A5EB9EA4D!123&authkey=!AGLQBSUG2g-qepw&ithint=video%2cmp4)
