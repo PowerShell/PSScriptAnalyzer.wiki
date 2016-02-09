@@ -19,7 +19,7 @@ Topics Discussed:
  - [Contribution required] Looking for contributions to issues marked as “New Rules, Up for grabs”
  - Wiki – Opened this to be editable by world – Content the community wants to publish here? Can we use the existing Agenda/Meeting notes template?
 
-##[Announce on Twitter about upcoming meetings]
+######[Announce on Twitter about upcoming meetings]
 
 * Skype Recording of the online meeting:
  - https://onedrive.live.com/redir?resid=EF4B329A5EB9EA4D!136&authkey=!AO0elIRHskAjtCM&ithint=video%2cmp4
