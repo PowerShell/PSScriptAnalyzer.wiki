@@ -1,6 +1,6 @@
 Agenda:
 
-* Thank community for feedback/issues/suggestions. Also for PRs containing bug fixes and updated to help content
+* Thank community for feedback/issues/suggestions. Also for PRs containing bug fixes and updates to help content
 
 * Need Opinion: Identify Style based rules in default rule set
     - We need to consider adding certain Style based rules that have community consensus to the default rule set
