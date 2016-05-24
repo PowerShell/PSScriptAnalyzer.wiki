@@ -1,6 +1,27 @@
 # 03/29/2016
 
-Agenda:
+## Notes
+
+* Implement style-based rules (not enabled by default)?
+  -	Keith: used to having two separate
+  -	Need a way to tell the difference between style rules and functionality rules
+  -	SourceName getting cutoff in smaller conhost buffers
+* Autocorrection of rules
+  -	Prototyped already using a single extent emitted by Inovke-ScriptAnalzyer
+  -	Useful going forward with style rules
+  -	Don't need command-line autocorrect right now
+* User-configurable rules
+  -	Generic set of configurability: ability to override severity
+  -	Global switch: "treat warnings as error"
+  -	Cmdlet alias rule has a whitelist
+  -	AvoidUserNameAndPasswordParams can also take a whitelist of strings
+  -	Could edit the number of allowed positional params in AvoidPositionalParams
+    - Also have a switch for positional params allowed for built-in
+* Alias the SuppressMessage attribute
+  - Totally fine to take an array of rules to suppress
+* Username and password is still firing a noisy extent
+
+## Agenda
 
 * Thank community for feedback/issues/suggestions. Also for PRs containing bug fixes and updates to help content
 
@@ -74,15 +95,15 @@ Discuss features to get community opinion:
  - Optional logging metrics for rule applications
  - Support for custom rules as streams
  - Close issues that have no consensus
- 
- 
+
+
 Open Items:
  - PS v3 support – status
     - https://github.com/PowerShell/PSScriptAnalyzer/pull/122
  - Up-for-Grabs issues in GitHub – need takers
  - Documentation status
- 
- 
+
+
 Updates from our team:
  - PSSA v1.1.0 released to gallery – our most significant release so far – Profile support/API support/New rules etc
  - https://github.com/PowerShell/PSScriptAnalyzer/releases/tag/1.1.0
@@ -107,11 +128,11 @@ https://onedrive.live.com/redir?resid=EF4B329A5EB9EA4D!125&authkey=!AD6j7fgt_17o
  - Important for script migration
 
 * Profiles
- - What profiles of rules we ship instead of how profiles work 
+ - What profiles of rules we ship instead of how profiles work
 	 -  Different scenarios
 	 - Provide default rule profiles
 
-* Rules	
+* Rules
  - Validate help comments
  - Help file should be utf-8
 
@@ -127,10 +148,10 @@ https://onedrive.live.com/redir?resid=EF4B329A5EB9EA4D!125&authkey=!AD6j7fgt_17o
  - Scott's team [ScriptAnalyzer ISE Plugin] to finish the suppression feature -> right click and enable suppression source/file
 
 * Profile discussion
- - Kirk: Only need to turn some things off 
+ - Kirk: Only need to turn some things off
  - Chendra: VS dev teams need a few rules to develop and verify?
  - Joel: Only want to disable some rules for modules like ShowUI and XML.
- - Pass along rule profiles 
+ - Pass along rule profiles
  - Additional request for PowerShell grammars via DSLs
  - LaunguagePx
 
@@ -140,7 +161,7 @@ https://onedrive.live.com/redir?resid=EF4B329A5EB9EA4D!125&authkey=!AD6j7fgt_17o
 
 * Style guide:
  - Every style guide can be different
- - Too late to decide certain language uses such as : whether a backtick should be used 
+ - Too late to decide certain language uses such as : whether a backtick should be used
  - Collaboration: every rule can be linkable
 
 # 05/08/2015
