@@ -1,6 +1,17 @@
 # May 24, 2016
 
-# Agenda
+## Notes
+* DSC Parse error fix changes
+  - Change SaveDscResourceDependency to SaveDscDependency
+  - Have logic to clear module cache
+* Settings file precedence
+  - No module name in project-scoped settings file
+* Find way to filter module manifest .psd1 files for analysis so that non-module manifest .psd1 are not flagged by the rules
+* Analyze helper function for presence of shouldprocess
+* Implement rulesets functionality and enable them to be easily discoverable by the user
+  - implementing tags may prove useful for this feature
+
+## Agenda
 - Thank the community
 - Brief overview of the next release
     - Engine
