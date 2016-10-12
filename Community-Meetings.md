@@ -1,3 +1,18 @@
+# October 18, 2016
+
+## Agenda
+* Feedback on [1.8.0](https://github.com/PowerShell/PSScriptAnalyzer/blob/1.8.0/CHANGELOG.md)
+* [PSAvoidUsingConvertToSecureStringWithPlainText](https://github.com/PowerShell/PSScriptAnalyzer/blob/1.8.0/RuleDocumentation/AvoidUsingConvertToSecureStringWithPlainText.md) issues.
+* Other Open Issues
+  - [Deprecated Rules should be included and be available to call manually](https://github.com/PowerShell/PSScriptAnalyzer/issues/578)
+  - [Add suggestion to read About_TOPIC files to Script Analyzer rules](https://github.com/PowerShell/PSScriptAnalyzer/issues/575)
+  - [Support for custom rules as streams](https://github.com/PowerShell/PSScriptAnalyzer/issues/312)
+  - [Additional properties in the emitted diagnostic records ](https://github.com/PowerShell/PSScriptAnalyzer/issues/315)
+  - [Should PSScriptAnalyzer suggest use of the RemotingCapability cmdlet attribute when a ComputerName parameter is used?](https://github.com/PowerShell/PSScriptAnalyzer/issues/397)
+  - [Provide a way to customize Custom Rule environment ](https://github.com/PowerShell/PSScriptAnalyzer/issues/525)
+  - [Help generate a report card for modules](https://github.com/PowerShell/PSScriptAnalyzer/issues/436)
+  - [PSScriptAnalyzer doesn't seem to be using the SuppressMessageAttribute ctor fields as intended](https://github.com/PowerShell/PSScriptAnalyzer/issues/276)
+
 # May 24, 2016
 
 ## Notes
