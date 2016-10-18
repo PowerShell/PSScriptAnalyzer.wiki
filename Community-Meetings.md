@@ -1,5 +1,19 @@
 # October 18, 2016
 
+## Notes
+* For Plaster templates, PowerShell source is located in `src/` directory whereas `PSScriptAnalyzerSettings.psd1` is located in the project root. When PSScriptAnalyzer is pointed to the root, it should scan only `src/`. PSSA settings file needs a include/exclude directory key to facilitate such behavior.
+* Some possible actions to alleviate [PSAvoidUsingConvertToSecureStringWithPlainText](https://github.com/PowerShell/PSScriptAnalyzer/blob/1.8.0/RuleDocumentation/AvoidUsingConvertToSecureStringWithPlainText.md) issues
+  - Provide more information in the violation description and possible point to relevant online resources
+  - Can narrow down the applicability of the rule by scanning for `Read-Host` followed by `ConvertTo-Securestring -AsPlainText` invocation
+* Provide a more convenient way to suppress rules through comments, e.g.,
+  ```
+  ### disable rule: PSUseApprovedVerbs
+  function obtain-foo { }
+  ```
+  will suppress `PSUseApprovedVerbs` on the entire script following the `### disable rule` flag.
+
+(*We would like to thank all the people who could attend the community call and provide their valuable suggestions. Also, we would like to apologize to all the people who dialed in at 10:00 am because of the the incorrect meeting time posted on the [blog](https://blogs.msdn.microsoft.com/powershell/2016/10/13/psscriptanalyzer-community-call-oct-18-2016/).)*
+
 ## Agenda
 * Feedback on [1.8.0](https://github.com/PowerShell/PSScriptAnalyzer/blob/1.8.0/CHANGELOG.MD)
 * [PSAvoidUsingConvertToSecureStringWithPlainText](https://github.com/PowerShell/PSScriptAnalyzer/blob/1.8.0/RuleDocumentation/AvoidUsingConvertToSecureStringWithPlainText.md) issues: #574, #562, #627.
