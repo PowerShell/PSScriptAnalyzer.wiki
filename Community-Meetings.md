@@ -1,7 +1,7 @@
 # October 18, 2016
 
 ## Agenda
-* Feedback on [1.8.0](https://github.com/PowerShell/PSScriptAnalyzer/blob/1.8.0/CHANGELOG.md)
+* Feedback on [1.8.0](https://github.com/PowerShell/PSScriptAnalyzer/blob/1.8.0/CHANGELOG.MD)
 * [PSAvoidUsingConvertToSecureStringWithPlainText](https://github.com/PowerShell/PSScriptAnalyzer/blob/1.8.0/RuleDocumentation/AvoidUsingConvertToSecureStringWithPlainText.md) issues.
 * Other Open Issues
   - [Deprecated Rules should be included and be available to call manually](https://github.com/PowerShell/PSScriptAnalyzer/issues/578)
