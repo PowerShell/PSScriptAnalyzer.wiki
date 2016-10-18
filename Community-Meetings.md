@@ -2,7 +2,7 @@
 
 ## Agenda
 * Feedback on [1.8.0](https://github.com/PowerShell/PSScriptAnalyzer/blob/1.8.0/CHANGELOG.MD)
-* [PSAvoidUsingConvertToSecureStringWithPlainText](https://github.com/PowerShell/PSScriptAnalyzer/blob/1.8.0/RuleDocumentation/AvoidUsingConvertToSecureStringWithPlainText.md) issues.
+* [PSAvoidUsingConvertToSecureStringWithPlainText](https://github.com/PowerShell/PSScriptAnalyzer/blob/1.8.0/RuleDocumentation/AvoidUsingConvertToSecureStringWithPlainText.md) issues: #574, #562, #627.
 * Other Open Issues
   - [Deprecated Rules should be included and be available to call manually](https://github.com/PowerShell/PSScriptAnalyzer/issues/578)
   - [Add suggestion to read About_TOPIC files to Script Analyzer rules](https://github.com/PowerShell/PSScriptAnalyzer/issues/575)
