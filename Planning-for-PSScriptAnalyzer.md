@@ -41,7 +41,7 @@ PSScriptAnalyzer is an evolving product and we hope that this tool will help Pow
 * Suppression functionality 
     Have similar functionality support as FxCop that allows the user to suppress certain rules on certain functions/modules/files within scripts.
 
-* Wildcard support for both Inovke-ScriptAnalyzer and Get-ScriptAnalyzerRule
+* Wildcard support for both Invoke-ScriptAnalyzer and Get-ScriptAnalyzerRule
     eg. Invoke-ScriptAnalyzer -IncludeRule PSAvoid*
 * Added filter to get rules by severity
 
